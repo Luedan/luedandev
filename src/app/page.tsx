@@ -1,11 +1,11 @@
-import { AboutMe } from "@/components/AboutMe";
-import ContactInfo from "@/components/ContactInfo";
-import Courses from "@/components/Courses";
-import Education from "@/components/Education";
-import Experience from "@/components/Experience";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
-import ProfileHeader from "@/components/ProfileHeader";
-import Skills from "@/components/Skills";
+import { AboutMe } from "@/components/cv/AboutMe";
+import ContactInfo from "@/components/cv/ContactInfo";
+import Courses from "@/components/cv/Courses";
+import Education from "@/components/cv/Education";
+import Experience from "@/components/cv/Experience";
+import LanguageSwitcher from "@/components/cv/LanguageSwitcher";
+import ProfileHeader from "@/components/cv/ProfileHeader";
+import Skills from "@/components/cv/Skills";
 
 export default function Home() {
   return (
