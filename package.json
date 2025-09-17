@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "gen:mig": "npx drizzle-kit generate",
+    "apply:mig": "npx drizzle-kit migrate"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.16",
